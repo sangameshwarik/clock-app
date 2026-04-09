@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "29618000000021004",
+      "name": "Digital-Clock",
+      "domain": {
+        "id": "50038813368",
+        "name": "digital-clock-60064619059.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60064619059",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
